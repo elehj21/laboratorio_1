@@ -86,3 +86,19 @@ exercises.c:82:15: error: ‘P3’ undeclared (first use in this function); did 
       |               P2
 exercises.c:82:15: note: each undeclared identifier is reported only once for each function it appears in
 2d149fe
+Fri Mar 20 06:03:09 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:82:15: error: ‘P3’ undeclared (first use in this function); did you mean ‘p3’?
+   82 |          push(P3, top(P1));
+      |               ^~
+      |               p3
+exercises.c:82:15: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:79:11: error: unused variable ‘p3’ [-Werror=unused-variable]
+   79 |    Stack* p3 = create_stack();
+      |           ^~
+cc1: all warnings being treated as errors
+5c4086d
