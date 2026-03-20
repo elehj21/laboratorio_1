@@ -1,0 +1,41 @@
+Fri Mar 20 05:54:31 PM UTC 2026: 
+ exercises.c | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:79:4: error: unknown type name ‘p3’
+   79 |    p3 *create_stack();
+      |    ^~
+exercises.c:79:8: error: conflicting types for ‘create_stack’; have ‘int *()’
+   79 |    p3 *create_stack();
+      |        ^~~~~~~~~~~~
+In file included from exercises.c:7:
+stack.h:8:8: note: previous definition of ‘create_stack’ with type ‘Stack *()’ {aka ‘List *()’}
+    8 | Stack *create_stack() { return create_list(); }
+      |        ^~~~~~~~~~~~
+exercises.c:80:15: error: ‘p1’ undeclared (first use in this function); did you mean ‘P1’?
+   80 |    while(*top(p1) != NULL)
+      |               ^~
+      |               P1
+exercises.c:80:15: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:82:15: error: ‘p3’ undeclared (first use in this function)
+   82 |          push(p3, *top(p1));
+      |               ^~
+exercises.c:83:17: error: expected ‘;’ before ‘}’ token
+   83 |          pop(p1)
+      |                 ^
+      |                 ;
+   84 |       }
+      |       ~          
+exercises.c:87:15: error: ‘p2’ undeclared (first use in this function); did you mean ‘P2’?
+   87 |          push(p2, top(p3));
+      |               ^~
+      |               P2
+exercises.c:88:18: error: expected ‘;’ before ‘}’ token
+   88 |          *pop(p3)
+      |                  ^
+      |                  ;
+   89 |       }
+      |       ~           
+8e5b212
