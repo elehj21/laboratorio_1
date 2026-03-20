@@ -64,3 +64,25 @@ exercises.c:82:19: error: dereferencing ‘void *’ pointer [-Werror]
 exercises.c:82:19: error: invalid use of void expression
 cc1: all warnings being treated as errors
 f57c9ba
+Fri Mar 20 05:59:30 PM UTC 2026: 
+ exercises.c | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:79:4: error: unknown type name ‘P3’
+   79 |    P3 *create_stack();
+      |    ^~
+exercises.c:79:8: error: conflicting types for ‘create_stack’; have ‘int *()’
+   79 |    P3 *create_stack();
+      |        ^~~~~~~~~~~~
+In file included from exercises.c:7:
+stack.h:8:8: note: previous definition of ‘create_stack’ with type ‘Stack *()’ {aka ‘List *()’}
+    8 | Stack *create_stack() { return create_list(); }
+      |        ^~~~~~~~~~~~
+exercises.c:82:15: error: ‘P3’ undeclared (first use in this function); did you mean ‘P2’?
+   82 |          push(P3, top(P1));
+      |               ^~
+      |               P2
+exercises.c:82:15: note: each undeclared identifier is reported only once for each function it appears in
+2d149fe
