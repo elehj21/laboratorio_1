@@ -39,3 +39,28 @@ exercises.c:88:18: error: expected ‘;’ before ‘}’ token
    89 |       }
       |       ~           
 8e5b212
+Fri Mar 20 05:58:05 PM UTC 2026: 
+ exercises.c | 14 +++++++-------
+ 1 file changed, 7 insertions(+), 7 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:79:4: error: ‘P3’ undeclared (first use in this function); did you mean ‘P2’?
+   79 |    P3 = stack *create_stack();
+      |    ^~
+      |    P2
+exercises.c:79:4: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:79:9: error: ‘stack’ undeclared (first use in this function); did you mean ‘Stack’?
+   79 |    P3 = stack *create_stack();
+      |         ^~~~~
+      |         Stack
+exercises.c:80:10: error: dereferencing ‘void *’ pointer [-Werror]
+   80 |    while(*top(P1) != NULL)
+      |          ^~~~~~~~
+exercises.c:80:10: error: void value not ignored as it ought to be
+exercises.c:82:19: error: dereferencing ‘void *’ pointer [-Werror]
+   82 |          push(P3, *top(P1));
+      |                   ^~~~~~~~
+exercises.c:82:19: error: invalid use of void expression
+cc1: all warnings being treated as errors
+f57c9ba
