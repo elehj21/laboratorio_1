@@ -153,3 +153,14 @@ Sat Mar 21 12:35:05 AM UTC 2026:
  tests:  3|2
 total_score: 30/70
 6833eed
+Sat Mar 21 12:41:42 AM UTC 2026: 
+ exercises.c | 11 +++++++++++
+ 1 file changed, 11 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:84:17: error: comparison between pointer and integer [-Werror]
+   84 |          if(num == elem)
+      |                 ^~
+cc1: all warnings being treated as errors
+86c63ee
