@@ -141,3 +141,9 @@ exercises.c:66:15: error: assignment to ‘int’ from ‘int *’ makes integer
    66 |          *num = (int*)next(L);
       |               ^
 06ff637
+Sat Mar 21 12:33:51 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|2
+total_score: 30/70
+d9c1591
