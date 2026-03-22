@@ -255,3 +255,22 @@ exercises.c:140:29: error: comparison between pointer and integer [-Werror]
       |                             ^~
 cc1: all warnings being treated as errors
 4bde56b
+Sun Mar 22 04:50:51 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:30: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  134 |             push(pila, cadena[i]);
+      |                        ~~~~~~^~~
+      |                              |
+      |                              char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:140:23: error: invalid use of incomplete typedef ‘Stack’ {aka ‘List’}
+  140 |                if(top(*pila) == cadena[i])
+      |                       ^~~~~
+0b11dc0
