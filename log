@@ -295,3 +295,20 @@ exercises.c:140:19: error: dereferencing ‘void *’ pointer [-Werror]
 exercises.c:140:19: error: void value not ignored as it ought to be
 cc1: all warnings being treated as errors
 20e7115
+Sun Mar 22 05:02:41 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:24: error: invalid use of void expression
+  134 |             push(pila, (void) cadena[i]);
+      |                        ^~~~~~~~~~~~~~~~
+exercises.c:140:24: error: expected ‘)’ before ‘top’
+  140 |                if((char top(pila)) == cadena[i])
+      |                   ~    ^~~~
+      |                        )
+exercises.c:140:36: error: expected expression before ‘==’ token
+  140 |                if((char top(pila)) == cadena[i])
+      |                                    ^~
+97df116
