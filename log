@@ -235,3 +235,23 @@ stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is o
       |           ~~~~~~~^~~~~
 cc1: all warnings being treated as errors
 4d70801
+Sun Mar 22 04:47:39 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:30: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  134 |             push(pila, cadena[i]);
+      |                        ~~~~~~^~~
+      |                              |
+      |                              char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:140:29: error: comparison between pointer and integer [-Werror]
+  140 |                if(top(pila) == cadena[i])
+      |                             ^~
+cc1: all warnings being treated as errors
+4bde56b
