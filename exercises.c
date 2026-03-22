@@ -137,7 +137,8 @@ int parentesisBalanceados(char *cadena) {
          {
             if(top(pila) != NULL)
             {
-               if((char top(pila)) == cadena[i])
+               char ultimo = top(pila);
+               if((ultimo)) == cadena[i])
                {
                   pop(pila);
                }
