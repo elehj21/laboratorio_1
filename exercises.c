@@ -133,13 +133,13 @@ int parentesisBalanceados(char *cadena) {
          {
             push(pila,  &cadena[i]);
          }
-         else if(cadena[i] == ')' || cadena[i] == ']' || cadena[i] == '}')
+         
+         if(cadena[i] == ')')
          {
             if(top(pila) != NULL)
             {
                char ultimo = *(char*) top(pila);
-               
-               if(ultimo == cadena[i])
+               if(ultimo == '(')
                {
                   pop(pila);
                }
@@ -147,6 +147,32 @@ int parentesisBalanceados(char *cadena) {
             }
             else return 0;
          }
+         if(cadena[i] == '}')
+            {
+               if(top(pila) != NULL)
+               {
+                  char ultimo = *(char*) top(pila);
+                  if(ultimo == '{')
+                  {
+                     pop(pila);
+                  }
+                  else return 0;
+               }
+               else return 0;
+            }
+         if(cadena[i] == ']')
+            {
+               if(top(pila) != NULL)
+               {
+                  char ultimo = *(char*) top(pila);
+                  if(ultimo == '[')
+                  {
+                     pop(pila);
+                  }
+                  else return 0;
+               }
+               else return 0;
+            }
       }
    if(top(pila) == NULL) return 1;
    else return 0;
