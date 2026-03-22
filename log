@@ -184,3 +184,31 @@ Sat Mar 21 12:49:53 AM UTC 2026:
  tests:  4|1
 total_score: 50/70
 452644e
+Sun Mar 22 04:42:26 PM UTC 2026: 
+ exercises.c | 23 +++++++++++++++++++++++
+ 1 file changed, 23 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:30: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  134 |             push(pila, cadena[i]);
+      |                        ~~~~~~^~~
+      |                              |
+      |                              char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:140:29: error: comparison between pointer and integer [-Werror]
+  140 |                if(top(pila) == cadena[i])
+      |                             ^~
+exercises.c:149:16: error: passing argument 1 of ‘top’ makes pointer from integer without a cast [-Wint-conversion]
+  149 |    if(top(pila == NULL)) return 1;
+      |                ^
+      |                |
+      |                int
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+cc1: all warnings being treated as errors
+97d2e07
