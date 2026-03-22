@@ -131,13 +131,13 @@ int parentesisBalanceados(char *cadena) {
       {
          if(cadena[i] == '(' || cadena[i] == '[' || cadena[i] == '{')
          {
-            push(pila, (void) cadena[i]);
+            push(pila,  &cadena[i]);
          }
          else if(cadena[i] == ')' || cadena[i] == ']' || cadena[i] == '}')
          {
             if(top(pila) != NULL)
             {
-               char ultimo = top(pila);
+               char ultimo = *(char*) top(pila);
                if((ultimo)) == cadena[i])
                {
                   pop(pila);

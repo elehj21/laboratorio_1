@@ -356,3 +356,41 @@ exercises.c:149:7: error: control reaches end of non-void function [-Werror=retu
       |       ^
 cc1: all warnings being treated as errors
 9c8c25e
+Sun Mar 22 05:07:40 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:141:29: error: expected expression before ‘==’ token
+  141 |                if((ultimo)) == cadena[i])
+      |                             ^~
+exercises.c:141:16: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+  141 |                if((ultimo)) == cadena[i])
+      |                ^~
+exercises.c:141:41: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  141 |                if((ultimo)) == cadena[i])
+      |                                         ^
+exercises.c:141:41: error: expected statement before ‘)’ token
+exercises.c:145:16: error: expected ‘}’ before ‘else’
+  145 |                else return 0;
+      |                ^~~~
+exercises.c: At top level:
+exercises.c:150:4: error: expected identifier or ‘(’ before ‘if’
+  150 |    if(top(pila) == NULL) return 1;
+      |    ^~
+exercises.c:151:4: error: expected identifier or ‘(’ before ‘else’
+  151 |    else return 0;
+      |    ^~~~
+exercises.c:152:4: error: expected identifier or ‘(’ before ‘return’
+  152 |    return 0;
+      |    ^~~~~~
+exercises.c:153:1: error: expected identifier or ‘(’ before ‘}’ token
+  153 | }
+      | ^
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:149:7: error: control reaches end of non-void function [-Werror=return-type]
+  149 |       }
+      |       ^
+cc1: all warnings being treated as errors
+330dfa7
