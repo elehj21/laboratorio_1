@@ -212,3 +212,26 @@ stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is o
       |           ~~~~~~~^~~~~
 cc1: all warnings being treated as errors
 97d2e07
+Sun Mar 22 04:43:33 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:24: error: invalid type argument of unary ‘*’ (have ‘int’)
+  134 |             push(pila, *cadena[i]);
+      |                        ^~~~~~~~~~
+exercises.c:140:29: error: comparison between pointer and integer [-Werror]
+  140 |                if(top(pila) == cadena[i])
+      |                             ^~
+exercises.c:149:16: error: passing argument 1 of ‘top’ makes pointer from integer without a cast [-Wint-conversion]
+  149 |    if(top(pila == NULL)) return 1;
+      |                ^
+      |                |
+      |                int
+In file included from exercises.c:7:
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+cc1: all warnings being treated as errors
+4d70801
